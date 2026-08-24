@@ -3,6 +3,9 @@ import shutil
 from tasks import slow_task, app as celery_app
 from tasks import process_csv
 from celery.result import AsyncResult # # type: ignore
+import os
+
+os.makedirs("uploads", exist_ok=True)
 
 app = FastAPI()
 
